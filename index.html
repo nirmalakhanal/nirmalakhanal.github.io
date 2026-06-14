@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    line-height:1.7;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(0,0,0,0.95);
+    border-bottom:1px solid #222;
+    z-index:1000;
+}
+
+.nav-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    font-size:1.3rem;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    opacity:.6;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:#bbb;
+    max-width:600px;
+    font-size:1.1rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 28px;
+    border:1px solid white;
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:white;
+    color:black;
+}
+
+section{
+    padding:100px 0;
+}
+
+.section-title{
+    font-size:2rem;
+    margin-bottom:40px;
+    border-left:4px solid white;
+    padding-left:15px;
+}
+
+.about p{
+    color:#ccc;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+}
+
+.skill{
+    border:1px solid #333;
+    padding:20px;
+    text-align:center;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.project{
+    border:1px solid #222;
+    padding:25px;
+    transition:.3s;
+}
+
+.project:hover{
+    transform:translateY(-5px);
+    border-color:#fff;
+}
+
+.project h3{
+    margin-bottom:10px;
+}
+
+.project p{
+    color:#aaa;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    color:#bbb;
+    margin-bottom:10px;
+}
+
+footer{
+    border-top:1px solid #222;
+    text-align:center;
+    padding:25px;
+    color:#777;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.6rem;
+    }
+
+    nav ul{
+        gap:12px;
+        font-size:.9rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="container nav-content">
+<div class="logo">PORTFOLIO</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<h1>Hi, I'm Your Name</h1>
+<p>
+Student • Learner • Creator
+</p>
+
+<p style="margin-top:15px;">
+Passionate about learning, technology, creativity, and building meaningful projects.
+</p>
+
+<a href="#projects" class="btn">View My Work</a>
+</div>
+</section>
+
+<section id="about" class="about">
+<div class="container">
+<h2 class="section-title">About Me</h2>
+
+<p>
+Write a short introduction here. Explain who you are,
+what you study, what you enjoy doing, and your goals.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+<h2 class="section-title">Skills</h2>
+
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Public Speaking</div>
+<div class="skill">Research</div>
+<div class="skill">Problem Solving</div>
+</div>
+
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Project One</h3>
+<p>
+Describe your project here. What problem does it solve?
+What technologies did you use?
+</p>
+</div>
+
+<div class="project">
+<h3>Project Two</h3>
+<p>
+Describe another project and your contribution.
+</p>
+</div>
+
+<div class="project">
+<h3>Project Three</h3>
+<p>
+Add your best work, achievements, competitions, or websites.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="container">
+<h2 class="section-title">Contact</h2>
+
+<p>Email: your@email.com</p>
+<p>Phone: +977-XXXXXXXXXX</p>
+<p>Location: Nepal</p>
+
+<a href="#" class="btn">Download CV</a>
+</div>
+</section>
+
+<footer>
+© 2026 Your Name. All Rights Reserved.
+</footer>
+
+</body>
+</html>
